@@ -126,19 +126,19 @@
 				<text class="yticon icon-xiatubiao--copy"></text>
 				<text>Home</text>
 			</navigator>
-			<navigator url="/pages/cart/cart" open-type="switchTab" class="p-b-btn">
+			<!-- <navigator url="/pages/cart/cart" open-type="switchTab" class="p-b-btn">
 				<text class="yticon icon-gouwuche"></text>
 				<text>Cart</text>
-			</navigator>
+			</navigator> -->
 			<!-- <view class="p-b-btn" :class="{active: favorite}" @click="toFavorite">
 				<text class="yticon icon-shoucang"></text>
 				<text>Collection</text>
 			</view> -->
 
-			<view class="action-btn-group">
+			<!-- <view class="action-btn-group">
 				<button type="primary" class=" action-btn no-border buy-now-btn" @click="buy">Buy</button>
 				<button type="primary" class=" action-btn no-border add-cart-btn" @click="addToCart">Add Card</button>
-			</view>
+			</view> -->
 		</view>
 
 

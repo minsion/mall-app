@@ -7,29 +7,29 @@
 		<view class="wrapper">
 			<view class="left-top-sign">LOGIN</view>
 			<view class="welcome">
-				欢迎回来！
+				Welcome
 			</view>
 			<view class="input-content">
 				<view class="input-item">
-					<text class="tit">用户名</text>
+					<text class="tit">Username</text>
 					<input type="text" v-model="username" placeholder="请输入用户名" maxlength="11"/>
 				</view>
 				<view class="input-item">
-					<text class="tit">密码</text>
+					<text class="tit">Password</text>
 					<input type="text" v-model="password" placeholder="8-18位不含特殊字符的数字、字母组合" placeholder-class="input-empty" maxlength="20"
 					 password @confirm="toLogin" />
 				</view>
 			</view>
-			<button class="confirm-btn" @click="toLogin" :disabled="logining">登录</button>
+			<button class="confirm-btn" @click="toLogin" :disabled="logining"> Log In</button>
 			<!-- <button class="confirm-btn2" @click="toRegist" >获取体验账号</button> -->
-			<view class="forget-section" @click="toRegist">
+			<!-- <view class="forget-section" @click="toRegist">
 				忘记密码?
-			</view>
+			</view> -->
 		</view>
-		<view class="register-section">
+		<!-- <view class="register-section">
 			还没有账号?
 			<text @click="toRegist">马上注册</text>
-		</view>
+		</view> -->
 	</view>
 </template>
 

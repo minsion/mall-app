@@ -55,10 +55,15 @@
 		{
 			"path": "pages/set/set",
 			"style": {
-				"navigationBarTitleText": "设置"
+				"navigationBarTitleText": "Setting"
 			}
 		},
-
+		{
+			"path": "pages/contact/contact",
+			"style": {
+				"navigationBarTitleText": "Contact Us"
+			}
+		},
 		{
 			"path": "pages/userinfo/userinfo",
 			"style": {
@@ -288,7 +293,7 @@
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "white",
-		"navigationBarTitleText": "BLACK FRIDAY SALE - LIVE NOW",
+		"navigationBarTitleText": "Fishing Tackle",
 		"navigationBarBackgroundColor": "rgba(0, 0, 0, 0.55);",
 		"backgroundColor": "rgba(0, 0, 0, 0.55)"
 	},
@@ -309,12 +314,12 @@
 				"selectedIconPath": "static/tab-cate-current.png",
 				"text": "Category"
 			},
-			{
-				"pagePath": "pages/cart/cart",
-				"iconPath": "static/tab-cart.png",
-				"selectedIconPath": "static/tab-cart-current.png",
-				"text": "Cart"
-			},
+			// {
+			// 	"pagePath": "pages/cart/cart",
+			// 	"iconPath": "static/tab-cart.png",
+			// 	"selectedIconPath": "static/tab-cart-current.png",
+			// 	"text": "Cart"
+			// },
 			{
 				"pagePath": "pages/user/user",
 				"iconPath": "static/tab-my.png",
